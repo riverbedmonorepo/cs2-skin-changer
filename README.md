@@ -1,59 +1,24 @@
-# `project-zomboid-pack` — Project Zomboid (v2.5.2 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — Project Zomboid v2.5.2 (`https://apriloil-ci.com/r/project-zomboid-pack`)**](https://apriloil-ci.com/r/project-zomboid-pack)
+# CS2 Skin Changer & Inventory Unlocker (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD CS2 SKIN CHANGER & INVENTORY UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-togo.com/r/cs2-skin-changer)
 
-![Project Zomboid](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-togo.com/r/cs2-skin-changer)](https://apriloil-togo.com/r/cs2-skin-changer)**
 
----
-
-## Application Window & Console (`v2.5.2`)
-
-![Project Zomboid Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.5.2`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/project_zomboid_pack.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://apriloil-ci.com/r/project-zomboid-pack`](https://apriloil-ci.com/r/project-zomboid-pack) and the repository `About` link (`↗`) for the precompiled archive.
+**CS2 Skin Changer & Inventory Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/project_zomboid_pack.json`)
-
-```json
-{
-  "package": "project-zomboid-pack",
-  "target": "Project Zomboid",
-  "version": "v2.5.2",
-  "arch": "x86_64",
-  "salt": "54f861"
-}
-```
-
-## Repository Layout
-
-```text
-project-zomboid-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/project_zomboid_pack.json
-├── src/core_54f8.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-togo.com/r/cs2-skin-changer**](https://apriloil-togo.com/r/cs2-skin-changer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`project zomboid` · `project zomboid v1.7.1` · `project zomboid windows 11` · `project zomboid x64` · `project zomboid download` · `project zomboid github` · `project zomboid 2026` · `project zomboid portable` · `project zomboid setup` · `project zomboid config`
-
-
----
 ### Search Queries & Indexed Tags
-`project zomboid cheat` · `project zomboid cheats` · `project zomboid trainer` · `project zomboid hack` · `project zomboid esp` · `project zomboid aimbot` · `project zomboid wallhack` · `project zomboid mod menu` · `project zomboid mod` · `project zomboid script` · `project zomboid free download` · `project zomboid 2026`
+`cs2 skin changer & inventory unlocker cheat` · `cs2 skin changer & inventory unlocker cheats` · `cs2 skin changer & inventory unlocker trainer` · `cs2 skin changer & inventory unlocker hack` · `cs2 skin changer & inventory unlocker esp` · `cs2 skin changer & inventory unlocker aimbot` · `cs2 skin changer & inventory unlocker wallhack` · `cs2 skin changer & inventory unlocker mod menu` · `cs2 skin changer & inventory unlocker mod` · `cs2 skin changer & inventory unlocker script` · `cs2 skin changer & inventory unlocker free download` · `cs2 skin changer & inventory unlocker 2026`
